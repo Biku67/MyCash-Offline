@@ -1,0 +1,6 @@
+{
+  "name": "MyCash Mobile",
+  "description": "Aplikasi manajemen iuran kelas dan transparansi keuangan kas sekolah dengan portal Siswa & Bendahara",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
